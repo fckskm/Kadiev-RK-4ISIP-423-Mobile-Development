@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Анкета и опрос</string>
+
+    <!-- Приветствие -->
+    <string name="welcome_title">Опрос клиентов</string>
+    <string name="welcome_text">Анкета состоит из трёх шагов: личные данные, предпочтения и отзыв. Ответы сохраняются автоматически, поэтому можно прерваться и продолжить позже.</string>
+    <string name="welcome_start">Начать анкету</string>
+    <string name="welcome_continue">Продолжить анкету</string>
+    <string name="welcome_clear">Удалить черновик</string>
+    <string name="welcome_draft_info">Найден черновик: заполнено %1$d %%</string>
+    <string name="welcome_no_draft">Черновика нет, анкета будет заполняться с нуля</string>
+    <string name="welcome_dark_theme">Тёмная тема</string>
+    <string name="draft_cleared">Черновик удалён</string>
+
+    <!-- Общие -->
+    <string name="btn_back">Назад</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_finish">Завершить</string>
+    <string name="step_format">Шаг %1$d из %2$d: %3$s</string>
+    <string name="progress_format">Заполнено: %1$d %%</string>
+    <string name="cd_logo">Значок анкеты</string>
+
+    <!-- Названия шагов -->
+    <string name="step1_title">Личные данные</string>
+    <string name="step2_title">Предпочтения</string>
+    <string name="step3_title">Отзыв</string>
+
+    <!-- Шаг 1 -->
+    <string name="hint_full_name">ФИО</string>
+    <string name="hint_birth_date">Дата рождения (ДД.ММ.ГГГГ)</string>
+    <string name="hint_email">Электронная почта</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="helper_full_name">Фамилия, имя и отчество через пробел</string>
+    <string name="helper_phone">Например, +7 900 123-45-67</string>
+    <string name="error_full_name_empty">Введите ФИО</string>
+    <string name="error_full_name">Укажите минимум фамилию и имя</string>
+    <string name="error_birth_empty">Введите дату рождения</string>
+    <string name="error_birth">Некорректная дата: нужна существующая дата в прошлом, формат ДД.ММ.ГГГГ</string>
+    <string name="error_email_empty">Введите адрес электронной почты</string>
+    <string name="error_email">Некорректный адрес, например name@example.com</string>
+    <string name="error_phone_empty">Введите номер телефона</string>
+    <string name="error_phone">Некорректный номер: нужно 10 или 11 цифр</string>
+
+    <!-- Шаг 2 -->
+    <string name="hint_city">Город</string>
+    <string name="contact_label">Предпочитаемый способ связи</string>
+    <string name="contact_email">Электронная почта</string>
+    <string name="contact_phone">Телефон</string>
+    <string name="contact_messenger">Мессенджер</string>
+    <string name="switch_newsletter">Получать новости по почте</string>
+    <string name="switch_promo">Участвовать в акциях</string>
+    <string name="switch_consent">Согласен на обработку персональных данных</string>
+    <string name="error_city">Выберите город из списка</string>
+    <string name="error_contact">Выберите способ связи</string>
+    <string name="error_consent">Без согласия на обработку данных анкету отправить нельзя</string>
+
+    <!-- Шаг 3 -->
+    <string name="rating_label">Оцените наш сервис</string>
+    <string name="hint_source">Как вы о нас узнали</string>
+    <string name="hint_comment">Комментарий (необязательно)</string>
+    <string name="switch_recommend">Порекомендую друзьям</string>
+    <string name="error_rating">Поставьте оценку от 1 до 5</string>
+    <string name="error_source">Выберите вариант из списка</string>
+    <string name="snackbar_fix_errors">Исправьте отмеченные поля</string>
+    <string name="snackbar_step_invalid">Шаг %1$d заполнен не полностью</string>
+
+    <!-- Сводка -->
+    <string name="summary_title">Итоговая сводка</string>
+    <string name="summary_share">Поделиться</string>
+    <string name="summary_save">Сохранить в файл</string>
+    <string name="summary_edit">Изменить ответы</string>
+    <string name="summary_new">Новая анкета</string>
+    <string name="summary_no_data">Данные анкеты не получены</string>
+    <string name="share_subject">Анкета клиента</string>
+    <string name="share_chooser">Отправить анкету через…</string>
+    <string name="error_no_app">Нет приложения, способного отправить анкету</string>
+    <string name="error_save_cancelled">Сохранение отменено: файл не выбран</string>
+    <string name="error_save_failed">Не удалось сохранить файл: %1$s</string>
+    <string name="save_done">Анкета сохранена в файл</string>
+    <string name="file_name">anketa.txt</string>
+
+    <!-- Подписи сводки -->
+    <string name="label_full_name">ФИО</string>
+    <string name="label_birth_date">Дата рождения</string>
+    <string name="label_email">Почта</string>
+    <string name="label_phone">Телефон</string>
+    <string name="label_city">Город</string>
+    <string name="label_contact">Способ связи</string>
+    <string name="label_newsletter">Новости по почте</string>
+    <string name="label_promo">Акции</string>
+    <string name="label_consent">Согласие на обработку данных</string>
+    <string name="label_rating">Оценка сервиса</string>
+    <string name="label_source">Источник</string>
+    <string name="label_comment">Комментарий</string>
+    <string name="label_recommend">Порекомендует друзьям</string>
+    <string name="yes">да</string>
+    <string name="no">нет</string>
+    <string name="empty_value">не указано</string>
+    <string name="rating_value">%1$d из 5</string>
+
+    <string-array name="cities">
+        <item>Москва</item>
+        <item>Санкт-Петербург</item>
+        <item>Казань</item>
+        <item>Новосибирск</item>
+        <item>Екатеринбург</item>
+        <item>Нижний Новгород</item>
+        <item>Краснодар</item>
+        <item>Самара</item>
+    </string-array>
+    <string-array name="sources">
+        <item>Реклама в интернете</item>
+        <item>Рекомендация знакомых</item>
+        <item>Социальные сети</item>
+        <item>Поиск в интернете</item>
+        <item>Другое</item>
+    </string-array>
+</resources>
