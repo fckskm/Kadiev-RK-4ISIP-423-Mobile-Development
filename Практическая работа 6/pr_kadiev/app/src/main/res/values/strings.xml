@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор скидки</string>
+    <string name="title_main">Калькулятор скидки</string>
+    <string name="title_second">Результат расчёта</string>
+
+    <string name="badge_text">Скидки до 100&#160;%</string>
+    <string name="cd_illustration">Иллюстрация: ценник со скидкой</string>
+    <string name="cd_result_icon">Значок: расчёт выполнен</string>
+
+    <string name="hint_price">Цена, ₽</string>
+    <string name="hint_discount">Скидка, %</string>
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_back">Назад</string>
+
+    <string name="result_placeholder">Введите цену и скидку и нажмите «Рассчитать»</string>
+    <string name="result_format">Новая цена: %1$s\nЭкономия: %2$s</string>
+    <string name="second_new_price">Новая цена: %1$s</string>
+    <string name="second_saving">Вы экономите: %1$s</string>
+    <string name="second_no_data">Данные не получены. Вернитесь назад и выполните расчёт.</string>
+
+    <string name="error_price_empty">Введите цену</string>
+    <string name="error_price_format">Цена должна быть числом, например 1999,90</string>
+    <string name="error_price_range">Цена должна быть больше 0 и не более 1 000 000 000</string>
+    <string name="error_discount_empty">Введите скидку</string>
+    <string name="error_discount_format">Скидка должна быть числом, например 15</string>
+    <string name="error_discount_range">Скидка должна быть от 0 до 100 %</string>
+    <string name="snackbar_fix_errors">Исправьте ошибки ввода: расчёт не выполнен</string>
+    <string name="snackbar_calculated">Расчёт выполнен</string>
+
+    <!-- Склонение единиц результата: используется getQuantityString -->
+    <plurals name="rubles">
+        <item quantity="one">%d рубль</item>
+        <item quantity="few">%d рубля</item>
+        <item quantity="many">%d рублей</item>
+        <item quantity="other">%d рубля</item>
+    </plurals>
+    <plurals name="kopecks">
+        <item quantity="one">%d копейка</item>
+        <item quantity="few">%d копейки</item>
+        <item quantity="many">%d копеек</item>
+        <item quantity="other">%d копейки</item>
+    </plurals>
+</resources>

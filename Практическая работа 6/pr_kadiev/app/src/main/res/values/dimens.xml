@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="illustration_height">180dp</dimen>
+    <dimen name="result_icon_box">160dp</dimen>
+    <dimen name="badge_padding_h">12dp</dimen>
+    <dimen name="badge_padding_v">6dp</dimen>
+    <dimen name="badge_margin">12dp</dimen>
+    <dimen name="corner_radius">16dp</dimen>
+    <dimen name="text_title">26sp</dimen>
+    <dimen name="text_body">18sp</dimen>
+    <dimen name="text_badge">14sp</dimen>
+</resources>
