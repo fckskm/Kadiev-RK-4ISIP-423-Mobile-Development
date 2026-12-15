@@ -1,0 +1,29 @@
+=== Дамп базы autoservice.db (after) ===
+CREATE TABLE `masters` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT NOT NULL, `experience` INTEGER NOT NULL);
+CREATE TABLE `orders` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `masterId` INTEGER NOT NULL, `car` TEXT NOT NULL, `cost` REAL NOT NULL, `date` INTEGER NOT NULL, FOREIGN KEY(`masterId`) REFERENCES `masters`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE );
+CREATE TABLE room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT);
+CREATE INDEX `index_orders_masterId` ON `orders` (`masterId`);
+
+таблица masters: 2 строк
+id | name | experience
+1 | Иванов Пётр | 12
+2 | Петров Сергей Иванович | 6
+
+таблица orders: 1208 строк
+id | masterId | car | cost | date
+1 | 1 | Toyota Camry | 45000.0 | 1794258000000 (10.11.2026)
+2 | 1 | Lada Vesta | 81500.0 | 1794430800000 (12.11.2026)
+3 | 2 | BMW X5 | 78000.0 | 1794690000000 (15.11.2026)
+6 | 1 | Toyota Camry | 47940.0 | 1760837658659 (19.10.2025)
+7 | 2 | Toyota Camry | 70279.0 | 1760853690794 (19.10.2025)
+8 | 2 | Skoda Octavia | 5200.0 | 1762927740057 (12.11.2025)
+9 | 1 | Audi A4 | 83810.0 | 1761865251494 (31.10.2025)
+10 | 1 | Audi A4 | 33000.0 | 1797195600000 (14.12.2026)
+11 | 1 | Audi A4 | 84941.0 | 1761785923733 (30.10.2025)
+12 | 1 | Toyota Camry | 47940.0 | 1760837658659 (19.10.2025)
+13 | 2 | Toyota Camry | 70279.0 | 1760853690794 (19.10.2025)
+14 | 2 | Skoda Octavia | 5200.0 | 1762927740057 (12.11.2025)
+... (ещё 1196)
+
+PRAGMA foreign_key_list(orders): [(0, 0, 'masters', 'masterId', 'id', 'NO ACTION', 'CASCADE', 'NONE')]
+PRAGMA index_list(orders): [('index_orders_masterId', 0)]

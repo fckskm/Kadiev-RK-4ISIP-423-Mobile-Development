@@ -1,0 +1,14 @@
+=== Дамп базы autoservice.db (before) ===
+CREATE TABLE `masters` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT NOT NULL, `experience` INTEGER NOT NULL);
+CREATE TABLE `orders` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `masterId` INTEGER NOT NULL, `car` TEXT NOT NULL, `cost` REAL NOT NULL, `date` INTEGER NOT NULL, FOREIGN KEY(`masterId`) REFERENCES `masters`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE );
+CREATE TABLE room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT);
+CREATE INDEX `index_orders_masterId` ON `orders` (`masterId`);
+
+таблица masters: 0 строк
+id | name | experience
+
+таблица orders: 0 строк
+id | masterId | car | cost | date
+
+PRAGMA foreign_key_list(orders): [(0, 0, 'masters', 'masterId', 'id', 'NO ACTION', 'CASCADE', 'NONE')]
+PRAGMA index_list(orders): [('index_orders_masterId', 0)]

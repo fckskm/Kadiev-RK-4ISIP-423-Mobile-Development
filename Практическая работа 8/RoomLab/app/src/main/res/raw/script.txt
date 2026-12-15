@@ -1,0 +1,38 @@
+# === 1. Подготовка и добавление (способ 1: BaseDao.insert) ===
+reset
+add master 12 Иванов Пётр
+add master 5 Петров Сергей
+add master 8 Сидоров Алексей
+add order 1 45000 10.11.2026 Toyota Camry
+add order 1 12500 12.11.2026 Lada Vesta
+add order 2 78000 15.11.2026 BMW X5
+add order 3 9900 01.12.2026 Kia Rio
+# === 2. Массовое добавление в транзакции (withTransaction) ===
+addmany 5
+# === 3. Просмотр (list: getAll + filter/map/sortedBy в Kotlin) ===
+list masters
+list orders
+# === 4. Изменение и поиск (способ 2: @Query с параметром) ===
+update order 2 81500
+update master 2 6 Петров Сергей Иванович
+find 1 20000
+stat 1
+join
+# === 5. Подписка на Flow: добавление заказа вызывает новый вывод ===
+watch 1
+add order 1 33000 14.12.2026 Audi A4
+# === 6. Удаление (у мастера удаляются все его заказы каскадом) ===
+delete order 4
+delete master 3
+# === 7. Ошибочные команды ===
+add master -3 Тестов Тест
+add master 5
+update order 999 100
+delete master 777
+add order 55 1000 01.01.2026 Ghost
+find abc 5
+foo bar
+# === 8. Содержимое таблиц и сравнение двух способов выборки ===
+dump
+addmany 1200
+bench 1 20000

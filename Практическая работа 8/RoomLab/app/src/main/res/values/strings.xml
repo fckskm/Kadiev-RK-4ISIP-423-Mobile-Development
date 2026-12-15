@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Автосервис: Room</string>
+    <string name="title">Автосервис: консоль Room</string>
+    <string name="hint_command">Команда, например: list orders</string>
+    <string name="btn_run">Выполнить</string>
+    <string name="btn_script">Запустить скрипт</string>
+    <string name="btn_reset">Очистить базу</string>
+    <string name="log_placeholder">Здесь появится вывод команд (он же дублируется в Logcat с тегом ROOM_LAB).</string>
+</resources>
