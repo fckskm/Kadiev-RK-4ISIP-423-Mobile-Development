@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JsonLab10: заказы</string>
+    <string name="title">Заказы (JSON и Gson)</string>
+    <string name="hint_filter">Сумма заказа больше, чем…</string>
+    <string name="btn_filter">Фильтр</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="btn_sort">По убыванию суммы</string>
+    <string name="sum_format">Сумма всех заказов (поле total): %1$s руб.</string>
+    <string name="order_total_format">%1$s руб.</string>
+    <string name="order_customer_format">%1$s, %2$s</string>
+    <string name="order_items_format">Товаров: %1$d</string>
+    <string name="paid_yes">оплачен</string>
+    <string name="paid_no">не оплачен</string>
+    <string name="new_title">Новый заказ</string>
+    <string name="hint_number">Номер (например, A-1004)</string>
+    <string name="hint_total">Сумма</string>
+    <string name="hint_name">Клиент</string>
+    <string name="hint_city">Город</string>
+    <string name="hint_items">Товары через запятую</string>
+    <string name="btn_add">Добавить заказ</string>
+    <string name="btn_save">Сохранить в файл и прочитать</string>
+    <string name="json_title">JSON всего списка</string>
+    <string name="file_title">Прочитано из файла (filesDir)</string>
+    <string name="error_filter_empty">Введите число для фильтра</string>
+    <string name="error_filter_number">Введите корректное число, например 780.0</string>
+    <string name="error_required">Заполните поле</string>
+    <string name="error_number">Сумма должна быть числом</string>
+    <string name="error_parse">Не удалось разобрать JSON: %1$s</string>
+    <string name="error_file">Ошибка работы с файлом: %1$s</string>
+    <string name="msg_added">Заказ добавлен</string>
+    <string name="msg_saved">Сохранено в файл: %1$d байт</string>
+    <string name="msg_filter_none">Нет заказов с суммой больше %1$s руб.</string>
+    <string name="msg_filtered">Фильтр: сумма строго больше %1$s руб. — найдено заказов: %2$d, их сумма %3$s руб.</string>
+</resources>

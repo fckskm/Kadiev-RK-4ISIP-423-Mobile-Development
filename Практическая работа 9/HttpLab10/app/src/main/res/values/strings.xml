@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HttpLab10: альбомы</string>
+    <string name="title">Альбомы пользователя</string>
+    <string name="hint_user_id">Номер пользователя (userId)</string>
+    <string name="btn_load">Загрузить</string>
+    <string name="status_idle">Введите номер пользователя от 1 до 10 и нажмите «Загрузить»</string>
+    <string name="status_loading">Загрузка…</string>
+    <string name="status_code">Ответ сервера: %1$d %2$s</string>
+    <string name="count_format">Найдено альбомов: %1$d</string>
+    <string name="error_empty">Введите номер пользователя — пустой запрос не отправляется</string>
+    <string name="error_not_number">Номер пользователя должен быть целым числом</string>
+    <string name="error_http">Ошибка сервера: код %1$d %2$s</string>
+    <string name="error_network">Сетевая ошибка: %1$s</string>
+    <string name="error_parse">Не удалось разобрать ответ сервера</string>
+    <string name="empty_result">Альбомов у этого пользователя нет</string>
+</resources>

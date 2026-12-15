@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#1565C0</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="text_primary">#1B1B1F</color>
+    <color name="text_secondary">#5A5F6B</color>
+    <color name="card_background">#F1F4FA</color>
+    <color name="error_text">#B3261E</color>
+</resources>
